@@ -1,0 +1,57 @@
+{
+  "school_name": "My School",
+  "prayer": null,
+  "pages": [],
+  "gallery": [],
+  "program": [
+    {
+      "id": "1",
+      "title": "School Prayer",
+      "person": "All students",
+      "duration": 3
+    },
+    {
+      "id": "2",
+      "title": "Thought of the Day",
+      "person": "Student Presenter",
+      "duration": 2
+    },
+    {
+      "id": "3",
+      "title": "News Headlines",
+      "person": "News Team",
+      "duration": 3
+    },
+    {
+      "id": "4",
+      "title": "National Pledge",
+      "person": "All students",
+      "duration": 2
+    }
+  ],
+  "script": "Good morning respected Principal, teachers and my dear friends!\\n\\nWelcome to today's morning assembly. Let us begin with the school prayer.\\n\\nThought of the day:\\n\\nThank you, and have a wonderful day!",
+  "announcements": [],
+  "events": [],
+  "checklist": [
+    {
+      "id": "a",
+      "title": "Prayer video checked",
+      "done": false
+    },
+    {
+      "id": "b",
+      "title": "Anchoring script ready",
+      "done": false
+    },
+    {
+      "id": "c",
+      "title": "Microphone and speakers tested",
+      "done": false
+    },
+    {
+      "id": "d",
+      "title": "Students lined up",
+      "done": false
+    }
+  ]
+}
